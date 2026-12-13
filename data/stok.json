@@ -1,0 +1,17 @@
+[
+    {
+        "malzeme_id": 2,
+        "miktar": 200000,
+        "birim": "g"
+    },
+    {
+        "malzeme_id": 1,
+        "miktar": 200000,
+        "birim": "g"
+    },
+    {
+        "malzeme_id": 3,
+        "miktar": 50000,
+        "birim": "g"
+    }
+]

@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "yemek_id": 1,
+        "malzeme_id": 1,
+        "miktar": 200,
+        "birim": "g"
+    },
+    {
+        "id": 2,
+        "yemek_id": 1,
+        "malzeme_id": 2,
+        "miktar": 200,
+        "birim": "g"
+    },
+    {
+        "id": 3,
+        "yemek_id": 1,
+        "malzeme_id": 3,
+        "miktar": 50,
+        "birim": "g"
+    }
+]

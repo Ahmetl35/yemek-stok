@@ -1,0 +1,189 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+    color: #222;
+}
+
+.container {
+    width: 90%;
+    max-width: 850px;
+    margin: 40px auto;
+}
+
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.page-header h1 {
+    margin: 0;
+}
+
+.page-header p {
+    margin-top: 8px;
+    color: #666;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.card h2 {
+    margin-top: 0;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    max-width: 450px;
+    padding: 9px;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.button {
+    padding: 9px 15px;
+    border: none;
+    border-radius: 4px;
+    background: #222;
+    color: white;
+    cursor: pointer;
+}
+
+.button:hover {
+    background: #444;
+}
+
+.link-button {
+    padding: 9px 14px;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+    background: white;
+    color: #222;
+    text-decoration: none;
+}
+
+.link-button:hover {
+    background: #eee;
+}
+
+.message {
+    padding: 10px 15px;
+    margin-bottom: 20px;
+    border-radius: 4px;
+}
+
+.success {
+    background: #e7f5e9;
+    border: 1px solid #9ad0a0;
+}
+
+.error {
+    background: #fde8e8;
+    border: 1px solid #e0a0a0;
+}
+
+.list-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.list-item:last-child {
+    border-bottom: none;
+}
+
+.unit {
+    margin-left: 8px;
+    color: #666;
+}
+
+.actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.actions form {
+    margin: 0;
+}
+
+.edit-link {
+    color: #222;
+}
+
+.delete-button {
+    padding: 7px 10px;
+    border: none;
+    border-radius: 4px;
+    background: #c62828;
+    color: white;
+    cursor: pointer;
+}
+
+.delete-button:hover {
+    background: #a82020;
+}
+
+.cancel-link {
+    margin-left: 10px;
+    color: #555;
+}
+
+.empty-message {
+    color: #666;
+}
+.menu {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.menu-item {
+    display: block;
+    padding: 16px;
+    background: #f7f7f7;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    color: #222;
+    text-decoration: none;
+    text-align: center;
+}
+
+.menu-item:hover {
+    background: #eee;
+}
+
+@media (max-width: 600px) {
+
+    .menu {
+        grid-template-columns: 1fr;
+    }
+
+}
